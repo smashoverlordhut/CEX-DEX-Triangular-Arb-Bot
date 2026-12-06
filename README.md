@@ -30,4 +30,4 @@
 To get started with the bot, please visit the official releases page to download the latest stable version and deployment instructions:
 
 [📥 Download Latest Release](../../releases)
-                       
+                        
